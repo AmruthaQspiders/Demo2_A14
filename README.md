@@ -1,2 +1,3 @@
 # Demo2_A14
-This is a demo of clone repo
+## Author : Amrutha B
+This is a demo of clone repo and pulling files into local repository
